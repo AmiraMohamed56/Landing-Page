@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abo Adham Showroom — Landing</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header py-3"> 
+    <div class="container d-flex align-items-center justify-content-between">
+      <a class="d-flex align-items-center text-decoration-none brand" href="#">
+        <img src="https://scontent-hbe1-2.xx.fbcdn.net/v/t39.30808-6/499214796_3947727688814702_931029769454340283_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=a5f93a&_nc_ohc=6fJvekpBRoAQ7kNvwFbo12T&_nc_oc=Adl2UrUNKFrkuZEPX2wfyduxBR7IGdao1bS3LhNg7fH-YxGFnf1fFWyTjH2doVHV3yU&_nc_zt=23&_nc_ht=scontent-hbe1-2.xx&_nc_gid=zAa4uNc-PkDw6Im1EdtB7g&oh=00_AfhrasELfP-nK5iEPdxOuUPrZfVmVOzU3Md12I-r8VIK5A&oe=69110854" alt="logo" class="logo me-2">
+        <span class="h4 mb-0">Abo Adham Showroom</span>
+      </a>
+      <div class="d-flex align-items-center">
+        <nav class="me-3 d-none d-md-block">
+          <a class="nav-link d-inline px-2" href="#services">Services</a>
+          <a class="nav-link d-inline px-2" href="#pricing">Pricing</a>
+          <a class="nav-link d-inline px-2" href="#about">About</a>
+          <a class="nav-link d-inline px-2" href="#contact">Contact</a>
+        </nav>
+        <button id="themeToggle" class="btn btn-outline-secondary btn-sm me-2" aria-label="Toggle theme"><i class="fa-regular fa-moon"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO / Carousel -->
+  <section class="hero">
+    <div id="serviceCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="images/section01.jpg" class="d-block w-100 hero-img" alt="Used Cars">
+          <div class="carousel-caption d-md-block text-start">
+            <h2 class="display-5 animate-zoom">Premium Used Cars</h2>
+            <p class="lead">Handpicked models, certified checks, and warranty options.</p>
+            <a class="btn btn-lg btn-light text-dark" href="#services">Explore</a>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="images/section02.jpg" class="d-block w-100 hero-img" alt="Parts">
+          <div class="carousel-caption d-md-block text-end">
+            <h2 class="display-5 animate-zoom">Quality Parts & Accessories</h2>
+            <p class="lead">Genuine parts and fast delivery for all makes and models.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="images/section03.jpg" class="d-block w-100 hero-img" alt="After Sales">
+          <div class="carousel-caption d-md-block text-center">
+            <h2 class="display-5 animate-zoom">After Sales & Servicing</h2>
+            <p class="lead">Expert technicians, original parts, and express service bookings.</p>
+            <a class="btn btn-lg btn-primary" href="#contact">Book Service</a>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#serviceCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#serviceCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </section>
+
+  <main class="container my-5">
+    <!-- Services -->
+    <div id="services">
+        <h3 class="section-title">Our Services</h3>
+        <div class="services-grid">
+        <div class="service-card">
+          <div class="icon-wrap"><i class="fa-solid fa-car-side"></i></div>
+          <div class="service-content">
+            <h5>New Cars</h5>
+            <p>Latest releases, test-drive, showroom demo units.</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="icon-wrap"><i class="fa-solid fa-car-rear"></i></div>
+          <div class="service-content">
+            <h5>Used Cars</h5>
+            <p>Certified, inspected pre-owned cars, trade-in evaluation.</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="icon-wrap"><i class="fa-solid fa-cogs"></i></div>
+          <div class="service-content">
+            <h5>After-Sales Service</h5>
+            <p>Repairs, maintenance and express service lanes.</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="icon-wrap"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+          <div class="service-content">
+            <h5>Used Car Parts</h5>
+            <p>Quality recycled parts with warranty and inspection reports.</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="icon-wrap"><i class="fa-solid fa-money-bill-trend-up"></i></div>
+          <div class="service-content">
+            <h5>Financing & Installments</h5>
+            <p>Flexible payment plans tailored to your budget.</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="icon-wrap"><i class="fa-solid fa-shield-halved"></i></div>
+          <div class="service-content">
+            <h5>Warranties & Insurance</h5>
+            <p>Comprehensive warranty and insurance packages available.</p>
+          </div>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+    <!-- About -->
+      <section id="about" class="mb-5 align-items-center">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-6">
+            <div class="about-card p-4 rounded shadow-sm neon-glass">
+              <h3 class="about-title">About</h3>
+              <p class="lead">
+                We make car buying and ownership delightful. Since 2008 we've helped
+                thousands of drivers find their perfect match and keep it running like new.
+              </p>
+              <ul class="list-unstyled mt-3">
+                <li><i class="fa-solid fa-check me-2"></i>Premium Quality</li>
+                <li><i class="fa-solid fa-check me-2"></i>Transparent Pricing</li>
+                <li><i class="fa-solid fa-check me-2"></i>Flexible Financing</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-6 text-center">
+            <div class="about-image-wrap">
+              <img class="img-fluid rounded shadow about-image" src="images/about.jpg" alt="About Abo Adham">
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+    <!-- Pricing -->
+    <section id="pricing" class="mb-5">
+      <h3 class="section-title">Pricing & Offers</h3>
+      <p class="text-muted">Special seasonal discounts and limited-time sale packages.</p>
+      <div class="row g-4 mt-3">
+        <div class="col-md-4">
+          <div class="card price-card h-100 text-center shadow-sm">
+            <div class="card-body">
+              <span class="badge bg-danger sale-badge">popular</span>
+              <h5 class="card-title mt-3">Starter Used</h5>
+              <p class="price-now display-6">-6%</p>
+              <p class="text-muted">Reliable daily drivers with service history and warranty.</p>
+              <a href="#contact" class="btn btn-primary">Buy Now</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card price-card h-100 text-center shadow-sm">
+            <div class="card-body">
+              <span class="badge bg-success new-badge">Best Value</span>
+              <h5 class="card-title mt-3">Premium Used</h5>
+              <p class="price-now display-6">-10%</p>
+              <p class="text-muted">Low-mileage models, full inspection & extended warranty options.</p>
+              <a href="#contact" class="btn btn-outline-primary">Learn More</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card price-card h-100 text-center shadow-sm">
+            <div class="card-body">
+              <span class="badge bg-warning text-dark limited-badge">Limited</span>
+              <h5 class="card-title mt-3">Service Pack</h5>
+              <p class="price-now display-6">4,500 EGP</p>
+              <p class="text-muted">Annual service package with priority bookings and discounts on parts.</p>
+              <a href="#contact" class="btn btn-primary">Get Pack</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="mb-5">
+      <h3 class="section-title">Get in Touch</h3>
+      <p class="text-muted">Reach us on social media or call directly for faster response.</p>
+      <div class="row g-4 mt-3">
+        <div class="col-md-6">
+          <div class="contact-card p-4 rounded shadow-sm">
+            <h4>Contact Info</h4>
+            <p><i class="fa-solid fa-phone me-2 text-primary"></i><a href="tel:+201007535656">+20 100 753 5656</a></p>
+            <p><i class="fa-brands fa-facebook me-2 text-primary"></i><a href="https://www.facebook.com/ahmd.wd.abw.adhm" target="_blank">/Abo Adham Showroom</a></p>
+            <p><i class="fa-solid fa-location-dot me-2 text-primary"></i>Judaydat El-hala ,Mansoura, Dakahlia</p>
+            <div class="mt-3">
+              <a class="btn btn-outline-primary me-2" href="https://www.facebook.com/ahmd.wd.abw.adhm" target="_blank"><i class="fa-brands fa-facebook"></i> Facebook</a>
+              <a class="btn btn-outline-success me-2" href="tel:+201007535656"><i class="fa-solid fa-phone"></i> Call</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <iframe
+            class="w-100 rounded shadow"
+            height="260"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d54714.92898104764!2d31.3315199!3d31.0414695!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14f79db9b7b4a36b%3A0x1f58737af1d7f21b!2sJudaydat%20El-Hala%2C%20Mansoura%2C%20Dakahlia%20Governorate!5e0!3m2!1sen!2seg!4v1730832900000"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4 bg-light mt-5">
+    <div class="container text-center small">© <span id="year"></span> Abo Adham Showroom — All rights reserved</div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="js/script.js"></script>
+</body>
+</html>
